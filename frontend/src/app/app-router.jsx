@@ -4,6 +4,7 @@ import { RootLayout } from "./RootLayout";
 import {
   AuthLayout,
   HomeMainLayout,
+  HomeMore
 } from "@/components/layouts";
 
 import {
@@ -39,6 +40,12 @@ export const router = createBrowserRouter([
         element: <HomeMainLayout />,
         children: [
           { path: "", element: <HomePage /> },
+        ],
+      },
+      {
+        path: "",
+        element: <HomeMore />,
+        children: [
           { path: "banggia", element: <BangGiaPage /> },
           { path: "gioithieu", element: <GioiThieuPage /> },
           { path: "tintuc", element: <TinTucPage /> },
@@ -46,7 +53,6 @@ export const router = createBrowserRouter([
           { path: "lienhe", element: <LienHePage /> },
         ],
       },
-
     ],
   },
 ]);
