@@ -30,16 +30,19 @@ export const HeaderHome = () => {
           {/* LOGO */}
           <div className="flex items-center gap-2">
             <div className="w-14 h-14 rounded-full border-4 border-yellow-500 flex items-center justify-center font-bold text-yellow-500 text-xl">
-              TQ
+              <img
+                src="https://inoxtrungquy.com/image/catalog/logo/Artboard-2.png"
+                alt="logo"
+                className="w-full h-full object-cover rounded-full"
+              />
             </div>
           </div>
-
           {/* MENU DESKTOP */}
           <nav className="hidden lg:flex items-center gap-8 font-medium">
-            <a href="#" className="text-yellow-600">
+            <a href="/" className="text-yellow-600">
               TRANG CHỦ
             </a>
-            <a href="#" className="hover:text-yellow-600">
+            <a href="/gioithieu" className="hover:text-yellow-600">
               GIỚI THIỆU
             </a>
 
@@ -55,35 +58,26 @@ export const HeaderHome = () => {
 
               {openDropdown && (
                 <div className="absolute top-full left-0 mt-2 w-56 bg-white shadow-lg rounded-lg border">
-                  <a
-                    href="#"
-                    className="block px-4 py-2 hover:bg-yellow-50"
-                  >
+                  <a href="#" className="block px-4 py-2 hover:bg-yellow-50">
                     Sản phẩm inox 1
                   </a>
-                  <a
-                    href="#"
-                    className="block px-4 py-2 hover:bg-yellow-50"
-                  >
+                  <a href="#" className="block px-4 py-2 hover:bg-yellow-50">
                     Sản phẩm inox 2
                   </a>
-                  <a
-                    href="#"
-                    className="block px-4 py-2 hover:bg-yellow-50"
-                  >
+                  <a href="#" className="block px-4 py-2 hover:bg-yellow-50">
                     Sản phẩm inox 3
                   </a>
                 </div>
               )}
             </div>
 
-            <a href="#" className="hover:text-yellow-600">
+            <a href="/banggia" className="hover:text-yellow-600">
               BẢNG GIÁ
             </a>
-            <a href="#" className="hover:text-yellow-600">
+            <a href="/tintuc" className="hover:text-yellow-600">
               TIN TỨC
             </a>
-            <a href="#" className="hover:text-yellow-600">
+            <a href="/lienhe" className="hover:text-yellow-600">
               LIÊN HỆ
             </a>
           </nav>
@@ -114,12 +108,12 @@ export const HeaderHome = () => {
         {openMenu && (
           <div className="lg:hidden border-t">
             <div className="flex flex-col p-4 gap-3 font-medium">
-              <a href="#">TRANG CHỦ</a>
-              <a href="#">GIỚI THIỆU</a>
-              <a href="#">DANH MỤC SẢN PHẨM</a>
-              <a href="#">BẢNG GIÁ</a>
-              <a href="#">TIN TỨC</a>
-              <a href="#">LIÊN HỆ</a>
+              <a href="/">TRANG CHỦ</a>
+              <a href="/gioithieu">GIỚI THIỆU</a>
+              <a href="/danhmuc">DANH MỤC SẢN PHẨM</a>
+              <a href="/banggia">BẢNG GIÁ</a>
+              <a href="/tintuc">TIN TỨC</a>
+              <a href="/lienhe">LIÊN HỆ</a>
             </div>
           </div>
         )}

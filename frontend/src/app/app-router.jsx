@@ -11,7 +11,12 @@ import {
   RegisterForm,
   ForgotPasswordForm,
   HomePage,
-  Forbidden
+  Forbidden,
+  BangGiaPage,
+  GioiThieuPage,
+  TinTucPage,
+  DanhMucPage,
+  LienHePage,
 } from "@/pages";
 
 export const router = createBrowserRouter([
@@ -34,6 +39,11 @@ export const router = createBrowserRouter([
         element: <HomeMainLayout />,
         children: [
           { path: "", element: <HomePage /> },
+          { path: "banggia", element: <BangGiaPage /> },
+          { path: "gioithieu", element: <GioiThieuPage /> },
+          { path: "tintuc", element: <TinTucPage /> },
+          { path: "danhmuc", element: <DanhMucPage /> },
+          { path: "lienhe", element: <LienHePage /> },
         ],
       },
 
